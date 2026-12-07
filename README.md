@@ -7,7 +7,7 @@
 2. Create new folder.
 3. Create new .js file in VS Code.
 4. console.log("Hallo World").
-5. File Extention.
+5. File Extension.
 6. Compiler & Interpreter
 7. JavaScript environment - node.js
 8. Install node.js
@@ -21,7 +21,7 @@
 3. Code space in github.
 4. Set up node.js in github code space vs code.
 5. Commit changes.
-6. Deactive your code space.
+6. Deactivate your code space.
 
 ## 4. let, var & const
 1. Goal of learning javaScript.
@@ -71,7 +71,7 @@
 
 ## 7. Operation In JavaScript
 1. Operations.
-2. Negetive value of numder.
+2. Negative value of number.
 3. Other operations.
 4. Addition of string.
 5. Addition of string and number.
