@@ -80,7 +80,7 @@
 8. console.log(+true)
 9. console.log(true+)
 10. console.log(+"")
-11. pre incriment and post incriment.
+11. pre increment and post increment.
 
 ## 8. Coparision Of Datatype
 1. ( > , < , >= , <= )
